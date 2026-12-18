@@ -1,0 +1,16 @@
+name = "plain-rain-8c0b"
+main = "src/worker.js"
+compatibility_date = "2026-05-01"
+
+[[durable_objects.bindings]]
+name = "SESSIONS"
+class_name = "DoorbellSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DoorbellSession"]
+
+# Optional, best-effort scan throttling only:
+# [[kv_namespaces]]
+# binding = "RATE"
+# id = "<kv-namespace-id>"
